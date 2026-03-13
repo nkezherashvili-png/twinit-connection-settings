@@ -1,0 +1,1 @@
+{"version":3,"file":"configuration.d.ts","sourceRoot":"","sources":["../../../src/components/api/configuration.ts"],"names":[],"mappings":"AAEA,eAAO,MAAM,gBAAgB,QAAa,OAAO,CAAC,GAAG,CAGpD,CAAC;AAEF,eAAO,MAAM,mBAAmB,QAAa,OAAO,CAAC,GAAG,CAGvD,CAAC;AAEF,eAAO,MAAM,iBAAiB,GAC5B,OAAO,MAAM,EACb,UAAU,MAAM,KACf,OAAO,CAAC,GAAG,CAMb,CAAC;AAEF,eAAO,MAAM,WAAW,QAAa,OAAO,CAAC,GAAG,CAG/C,CAAC"}
